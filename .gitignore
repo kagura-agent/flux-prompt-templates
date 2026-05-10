@@ -1,0 +1,10 @@
+.env
+*.env
+node_modules/
+.memex/
+.memexrc
+credentials*
+token*
+*.key
+.DS_Store
+Thumbs.db
